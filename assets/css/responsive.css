@@ -1,0 +1,340 @@
+
+
+@media(min-width:992px) and (max-width:1199.98px){
+#hero_section h1 {
+    font-size: 60px;
+}
+.location_slide .country_logo .country_logo_items {
+    padding: 5px 8px;
+}
+.payment_platform .chart .bar {
+    width: 80px;
+}
+#contact .contact_input form input{
+    padding: 16px;
+    width: 200px;
+}
+.payment_platform{
+  background-position: 20px center;
+}
+.payment_platform .right{
+    transform: translateX(40px) scale(0.8);
+}
+.payment_platform .right .feature{
+    margin: 25px 0;
+}
+.payment_platform .right .feature span{
+    padding: 12px;
+}
+.payment_platform .last_title{
+    margin-top: 50px;
+}
+
+
+
+}
+@media(min-width:768px) and (max-width:991.99px){
+    .location_slide .country_logo .country_logo_items {
+    min-width: fit-content;
+    }
+    #online_payment h3 {
+        text-align: center;
+}
+#online_payment p {
+    text-align: center;
+}
+#online_payment .online_payment_btn a {
+    width: 100%;
+    text-align: center;
+}
+#online_payment .online_payment_animate {
+    margin: auto;
+    margin-top: 20px;
+}
+#Payment_Services  .online_payment_btn a {
+    width: 100%;
+    text-align: center;
+}
+#Payment_Services .Payment_Services_slide {
+    margin-top: 20px;
+}
+.payment_platform .chart .bar {
+    width: 75px;
+}
+.payment_platform .features{
+    margin-top: 80px;
+}
+#footer h2 {
+    padding: 20px;
+    text-align: center;
+}
+}
+
+
+@media(min-width:520px) and (max-width:767.99px){
+    #hero_section h1 {
+    font-size: 55px;
+}
+  .location_slide .country_logo .country_logo_items {
+    min-width: fit-content;
+    margin: 5px 0;
+    }
+    .payment_slide .payment_slide_info h3 {
+    font-size: 30px;
+}
+.payment_slide .payment_slide_info h5 {
+    font-size: 24px;
+}
+#payment_gateway h3 {
+    font-size: 20px;
+    margin: 20px 0;
+    line-height: 30px;
+}
+
+#online_payment h3 {
+        text-align: center;
+}
+#online_payment p {
+    text-align: center;
+}
+#online_payment .online_payment_btn a {
+    width: 100%;
+    text-align: center;
+}
+#online_payment .online_payment_animate {
+    margin: auto;
+    margin-top: 20px;
+}
+#Payment_Services  .online_payment_btn a {
+    width: 100%;
+    text-align: center;
+}
+#Payment_Services .Payment_Services_slide {
+    margin-top: 20px;
+}
+#Payment_Services .Payment_Services_slide .Payment_Services_items img {
+    height: 30px;
+}
+#contact .contact_info h3 {
+    font-size: 30px;
+}
+#contact .contact_info .detials {
+    height: 30px;
+}
+#contact .contact_input form input {
+    width: 220px;
+}
+#footer h2 {
+    padding: 20px;
+    text-align: center;
+    font-size: 30px;
+}
+}
+
+
+@media(min-width:320px) and (max-width:519.99px){
+    #hero_section h1 {
+    font-size: 34px;
+}
+#hero_section h4 {
+    font-size: 18px;
+}
+#hero_section {
+    padding: 28px 0;
+}
+.location_slide h2 {
+    font-size: 18px;
+    padding: 14px 0;
+}
+.payment_slide .payment_slide_info {
+    padding: 0px;
+}
+.payment_slide .payment_slide_info h3 {
+    font-size: 18px;
+    line-height: 26px;
+}
+.payment_slide .payment_slide_info h5 {
+    font-size: 18px;
+}
+.payment_slide .payment_slide_btn a {
+    font-size: 13px;
+    padding: 10px 18px;
+    margin-top: 0px;
+}
+#payment_gateway h3 {
+    font-size: 14px;
+    margin: 15px 0;
+    line-height: 25px;
+}
+
+#online_payment h3 {
+        text-align: center;
+        font-size: 19px;
+}
+#online_payment p {
+    text-align: center;
+    font-size: 15px;
+    padding: 8px 0;
+}
+#online_payment .online_payment_btn a {
+    width: 100%;
+    text-align: center;
+}
+
+#online_payment .online_payment_animate {
+    height: 310px;
+    width: 371px;
+    margin-top: 20px;
+}
+#Payment_Services  h3 {
+    font-size: 26px;
+}
+
+#Payment_Services  .online_payment_btn a {
+    width: 100%;
+    text-align: center;
+}
+#Payment_Services .Payment_Services_slide {
+    margin-top: 20px;
+}
+#Payment_Services .Payment_Services_slide .Payment_Services_items img {
+    height: 30px;
+}
+#contact .contact_info h3 {
+    font-size: 29px;
+}
+#contact .contact_info p {
+    font-size: 15px;
+    padding: 9px 0;
+}
+#footer h2 {
+    padding: 0;
+    text-align: center;
+    font-size: 20px;
+}
+#footer .all_link a {
+    font-size: 14px;
+}
+}
+
+
+/* ============================about us page css start============================ */
+@media(min-width:320px) and (max-width:991.99px){
+#about_us .hero_info p{
+        padding: 0;
+    }
+}
+
+
+@media(min-width:992px) and (max-width:1199.99px){
+    #Industries .industies_container .items {
+    font-size: 24px;
+}
+#customer .customer_img_container .customer_items {
+    padding: 10px 20px;
+}
+}
+
+
+
+@media(min-width:768px) and (max-width:991.99px){
+    #Paykassma .items1 {
+    margin: 15px;
+}
+#Industries .industies_container .items {
+    font-size: 15px;
+    padding: 9px 16px;
+}
+#customer .customer_img_container {
+    padding: 50px 0;
+}
+#customer .customer_img_container .customer_items {
+    padding: 10px 20px;
+}
+.Gateway_Integration{
+    background: linear-gradient(#f4f8f8,#ebf8f9);
+}
+.Gateway_Integration p {
+    color: black;
+    font-size: 15px;
+    padding: 20px 50px 30px 0;
+}
+.Gateway_Integration h2 {
+    font-size: 35px;
+    color: black;
+}
+}
+
+
+
+
+@media(min-width:520px) and (max-width:767.99px){
+    #Paykassma .items1,
+    #Paykassma .items2{
+        width: 100%;
+    }
+    #Industries .industies_container .items {
+    font-size: 25px;
+    padding: 3px 15px;
+    margin: 7px 10px;
+}
+#customer .customer_img_container {
+    padding: 10px 0;
+}
+#customer .customer_img_container .customer_items {
+    padding: 10px;
+}
+.Gateway_Integration{
+    background: linear-gradient(#f4f8f8,#ebf8f9);
+}
+.Gateway_Integration p {
+    color: black;
+    font-size: 12px;
+    padding: 20px 0px 30px 0;
+}
+.Gateway_Integration h2 {
+    font-size: 22px;
+    color: black;
+}
+}
+
+
+
+
+
+@media(min-width:320px) and (max-width:519.99px){
+     #Paykassma .items1{
+        width: 100%;
+     }
+    #Paykassma .items2{
+        width: 100%;
+    }
+    #Paykassma .items1,
+    #paykassma .items2{
+    padding: 10px;
+}
+#mission .detials {
+    font-size: 16px;
+    padding: 10px;
+}
+   #Industries .industies_container .items {
+    font-size: 22px;
+    padding: 3px 15px;
+    margin: 7px 10px;
+}
+#Industries h2 {
+    font-size: 36px;
+}
+#customer h2 {
+    font-size: 22px;
+}
+#customer .star {
+    font-size: 20px;
+}
+#customer p {
+    font-size: 12px;
+}
+#customer{
+    margin: 20px 0;
+}
+}
